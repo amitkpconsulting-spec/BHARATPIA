@@ -1,6 +1,6 @@
 # India Digital Personal Data Protection (DPDP) Act 2023 - Local Privacy Impact Assessment (PIA) & Regulatory Risk Engine
 
-**GitHub Repository:** [https://github.com/amitkpconsulting-spec/pia-india](https://github.com/amitkpconsulting-spec/pia-india)
+**GitHub Repository:** [BHARATPIA](https://github.com/amitkpconsulting-spec/pia-india](https://github.com/amitkpconsulting-spec/BHARATPIA)
 
 ---
 
