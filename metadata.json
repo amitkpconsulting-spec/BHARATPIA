@@ -1,0 +1,6 @@
+{
+  "name": "PIA under DPDPA",
+  "description": "Digital Personal Data Protection & Local Privacy Impact Assessment (PIA) Engine with Sector-Specific Risk Scoring, Dual-ID Lineage, Provenance Logging, and Regulatory Alignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
